@@ -2,6 +2,14 @@
 
 ### psql: FATAL:  sorry, too many clients already
 
+This issue will manifest itself as either an issue on the crit-infrastructure Slack channel. 
+
+`dbmaster/postgres_alive_staging: psql: FATAL:  sorry, too many clients already`
+`
+
+You may all get an error when trying to log into the console app in staging that looks like this:
+`"ActiveRecord::ConnectionTimeoutError"`
+
 This problem sometimes occurs when the database fails to restore production data into staging correctly. A common is to do the following:
 
 * Restart the postgre database on staging:
