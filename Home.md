@@ -2,7 +2,7 @@
 
 ### psql: FATAL:  sorry, too many clients already
 
-This issue will manifest itself as either an issue on the crit-infrastructure Slack channel. 
+This issue will manifest itself as either a message on the crit-infrastructure Slack channel. 
 
 `dbmaster/postgres_alive_staging: psql: FATAL:  sorry, too many clients already`
 `
